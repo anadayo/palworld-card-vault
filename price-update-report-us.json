@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-02",
-  "parsed": 448,
+  "date": "2026-12-03",
+  "parsed": 450,
   "published": 80,
   "successful": 80,
   "failed": 0,
-  "priceUpdatedAt": "2026-12-02",
+  "priceUpdatedAt": "2026-12-03",
   "sets": [
     {
       "set": "BP01",
@@ -28,7 +28,7 @@
     },
     {
       "set": "PROMO",
-      "cards": 45,
+      "cards": 46,
       "groupId": 24851
     },
     {
@@ -43,7 +43,7 @@
     },
     {
       "set": "PROTOTYPE",
-      "cards": 0,
+      "cards": 1,
       "groupId": 24876
     }
   ]
