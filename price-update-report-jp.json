@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-09",
-  "catalogCards": 475,
-  "imageCount": 475,
+  "date": "2026-12-11",
+  "catalogCards": 571,
+  "imageCount": 571,
   "checked": 1,
   "updated": 0,
   "failed": 1,
@@ -10,7 +10,7 @@
   "errorCode": "mercari_app_router_without_items",
   "cards": [
     {
-      "card": "BP01-077SR",
+      "card": "BP01-021",
       "sales": 0,
       "updated": false,
       "error": "mercari_app_router_without_items"
