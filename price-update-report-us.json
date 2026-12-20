@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "parsed": 477,
+  "parsed": 502,
   "published": 80,
   "successful": 80,
   "failed": 0,
@@ -28,17 +28,17 @@
     },
     {
       "set": "PROMO",
-      "cards": 48,
+      "cards": 49,
       "groupId": 24851
     },
     {
       "set": "TD03",
-      "cards": 8,
+      "cards": 25,
       "groupId": 24852
     },
     {
       "set": "TD04",
-      "cards": 13,
+      "cards": 20,
       "groupId": 24853
     },
     {
