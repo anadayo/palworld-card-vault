@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "parsed": 526,
+  "parsed": 530,
   "published": 80,
   "successful": 80,
   "failed": 0,
@@ -8,7 +8,7 @@
   "sets": [
     {
       "set": "BP01",
-      "cards": 168,
+      "cards": 169,
       "groupId": 24842
     },
     {
@@ -33,12 +33,12 @@
     },
     {
       "set": "TD03",
-      "cards": 31,
+      "cards": 35,
       "groupId": 24852
     },
     {
       "set": "TD04",
-      "cards": 32,
+      "cards": 31,
       "groupId": 24853
     },
     {
