@@ -98,6 +98,20 @@
     "tcgUrl": "https://www.tcgplayer.com/product/713922/palworld-official-card-game-bp01-dawn-of-palpagos-relaxaurus-hungry-gunner-sp"
   },
   {
+    "id": "EBP01-026SP-725740",
+    "cardNo": "EBP01-026SP",
+    "productId": "725740",
+    "name": "Relaxaurus - Hungry Gunner (SP) (2nd Edition)",
+    "set": "Dawn of Palpagos",
+    "setCode": "BP01",
+    "sub": "SP",
+    "color": "Blue",
+    "dot": "#55c6e8",
+    "marketPrice": 39.95,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/725740_in_1000x1000.jpg",
+    "tcgUrl": "https://www.tcgplayer.com/product/725740/palworld-official-card-game-bp01-dawn-of-palpagos-relaxaurus-hungry-gunner-sp-2nd-edition"
+  },
+  {
     "id": "EBP01-027SP-713925",
     "cardNo": "EBP01-027SP",
     "productId": "713925",
@@ -219,7 +233,7 @@
     "sub": "SP",
     "color": "Purple",
     "dot": "#b983ed",
-    "marketPrice": 56.06,
+    "marketPrice": 54.54,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/714003_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/714003/palworld-official-card-game-bp01-dawn-of-palpagos-katress-abyssal-sorcerer-sp"
   },
@@ -250,20 +264,6 @@
     "marketPrice": 19.34,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/714032_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/714032/palworld-official-card-game-bp01-dawn-of-palpagos-zoes-strategy-osr"
-  },
-  {
-    "id": "EBP01-095OSR-725711",
-    "cardNo": "EBP01-095OSR",
-    "productId": "725711",
-    "name": "Zoe's Strategy (OSR) (2nd Edition)",
-    "set": "Dawn of Palpagos",
-    "setCode": "BP01",
-    "sub": "OSR",
-    "color": "Purple",
-    "dot": "#b983ed",
-    "marketPrice": 15.02,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/725711_in_1000x1000.jpg",
-    "tcgUrl": "https://www.tcgplayer.com/product/725711/palworld-official-card-game-bp01-dawn-of-palpagos-zoes-strategy-osr-2nd-edition"
   },
   {
     "id": "EBP01-095SP-714033",
@@ -331,7 +331,7 @@
     "sub": "SP",
     "color": "Red",
     "dot": "#ff6557",
-    "marketPrice": 54.96,
+    "marketPrice": 52.86,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/725454_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/725454/palworld-official-card-game-bp02-legends-awaken-chillet-ignis-ember-clad-dragon-sp"
   },
@@ -471,7 +471,7 @@
     "sub": "SP",
     "color": "Purple",
     "dot": "#b983ed",
-    "marketPrice": 34.69,
+    "marketPrice": 34.6,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/725565_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/725565/palworld-official-card-game-bp02-legends-awaken-selyne-sayas-moonlit-beacon-sp"
   },
@@ -807,7 +807,7 @@
     "sub": "PR",
     "color": "Red",
     "dot": "#ff6557",
-    "marketPrice": 27.26,
+    "marketPrice": 25.94,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/730007_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/730007/palworld-official-card-game-palworld-promo-cards-relaxaurus-lux-party-time-epr-021s"
   },
@@ -891,7 +891,7 @@
     "sub": "PR",
     "color": "Neutral",
     "dot": "#8c9aa0",
-    "marketPrice": 27.84,
+    "marketPrice": 27.93,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/730022_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/730022/palworld-official-card-game-palworld-promo-cards-eikthyrdeer-warden-of-the-woods-epr-029s"
   },
@@ -1031,7 +1031,7 @@
     "sub": "TSP",
     "color": "Purple",
     "dot": "#b983ed",
-    "marketPrice": 261.1,
+    "marketPrice": 246.23,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/713858_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/713858/palworld-official-card-game-td02-dawn-of-palpagos-green•purple-astegon-aegis-wyvern-of-death-tsp"
   },
@@ -1059,7 +1059,7 @@
     "sub": "TSR",
     "color": "Purple",
     "dot": "#b983ed",
-    "marketPrice": 19.32,
+    "marketPrice": 19.3,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/713872_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/713872/palworld-official-card-game-td02-dawn-of-palpagos-green•purple-strike-from-the-darkness-tsr"
   },
@@ -1101,7 +1101,7 @@
     "sub": "TSR",
     "color": "Blue",
     "dot": "#55c6e8",
-    "marketPrice": 25.89,
+    "marketPrice": 26.58,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/738498_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/738498/palworld-official-card-game-td04-eternal-ascent-blue•purple-pengullet-invincible-payload-tsr"
   },
