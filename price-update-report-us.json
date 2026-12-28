@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-28",
-  "parsed": 595,
+  "date": "2026-12-29",
+  "parsed": 608,
   "published": 80,
   "successful": 80,
   "failed": 0,
-  "priceUpdatedAt": "2026-12-28",
+  "priceUpdatedAt": "2026-12-29",
   "sets": [
     {
       "set": "BP01",
-      "cards": 210,
+      "cards": 221,
       "groupId": 24842
     },
     {
@@ -33,7 +33,7 @@
     },
     {
       "set": "TD03",
-      "cards": 43,
+      "cards": 45,
       "groupId": 24852
     },
     {

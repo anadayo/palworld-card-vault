@@ -37,7 +37,7 @@
     "sub": "SP",
     "color": "Red",
     "dot": "#ff6557",
-    "marketPrice": 63.02,
+    "marketPrice": 63.12,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/713903_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/713903/palworld-official-card-game-bp01-dawn-of-palpagos-mounted-machine-gun-sp"
   },
@@ -79,7 +79,7 @@
     "sub": "SSP",
     "color": "Blue",
     "dot": "#55c6e8",
-    "marketPrice": 456.92,
+    "marketPrice": 437.48,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/713919_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/713919/palworld-official-card-game-bp01-dawn-of-palpagos-chillet-dragon-whisperer-ssp"
   },
@@ -96,20 +96,6 @@
     "marketPrice": 71.57,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/713922_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/713922/palworld-official-card-game-bp01-dawn-of-palpagos-relaxaurus-hungry-gunner-sp"
-  },
-  {
-    "id": "EBP01-026SP-725740",
-    "cardNo": "EBP01-026SP",
-    "productId": "725740",
-    "name": "Relaxaurus - Hungry Gunner (SP) (2nd Edition)",
-    "set": "Dawn of Palpagos",
-    "setCode": "BP01",
-    "sub": "SP",
-    "color": "Blue",
-    "dot": "#55c6e8",
-    "marketPrice": 39.95,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/725740_in_1000x1000.jpg",
-    "tcgUrl": "https://www.tcgplayer.com/product/725740/palworld-official-card-game-bp01-dawn-of-palpagos-relaxaurus-hungry-gunner-sp-2nd-edition"
   },
   {
     "id": "EBP01-027SP-713925",
@@ -191,7 +177,7 @@
     "sub": "SP",
     "color": "Green",
     "dot": "#60d98a",
-    "marketPrice": 40.24,
+    "marketPrice": 39.39,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/713992_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/713992/palworld-official-card-game-bp01-dawn-of-palpagos-lilys-strategy-sp"
   },
@@ -205,7 +191,7 @@
     "sub": "SSP",
     "color": "Purple",
     "dot": "#b983ed",
-    "marketPrice": 146.1,
+    "marketPrice": 140.05,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/713997_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/713997/palworld-official-card-game-bp01-dawn-of-palpagos-helzephyr-wings-of-the-moonless-night-ssp"
   },
@@ -219,7 +205,7 @@
     "sub": "SP",
     "color": "Purple",
     "dot": "#b983ed",
-    "marketPrice": 51.43,
+    "marketPrice": 50.29,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/714000_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/714000/palworld-official-card-game-bp01-dawn-of-palpagos-shadowbeak-seed-of-despair-sp"
   },
@@ -247,7 +233,7 @@
     "sub": "RR",
     "color": "Purple",
     "dot": "#b983ed",
-    "marketPrice": 15.37,
+    "marketPrice": 15.65,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/714031_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/714031/palworld-official-card-game-bp01-dawn-of-palpagos-zoes-strategy"
   },
@@ -261,9 +247,23 @@
     "sub": "OSR",
     "color": "Purple",
     "dot": "#b983ed",
-    "marketPrice": 19.34,
+    "marketPrice": 19.4,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/714032_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/714032/palworld-official-card-game-bp01-dawn-of-palpagos-zoes-strategy-osr"
+  },
+  {
+    "id": "EBP01-095OSR-725711",
+    "cardNo": "EBP01-095OSR",
+    "productId": "725711",
+    "name": "Zoe's Strategy (OSR) (2nd Edition)",
+    "set": "Dawn of Palpagos",
+    "setCode": "BP01",
+    "sub": "OSR",
+    "color": "Purple",
+    "dot": "#b983ed",
+    "marketPrice": 16.61,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/725711_in_1000x1000.jpg",
+    "tcgUrl": "https://www.tcgplayer.com/product/725711/palworld-official-card-game-bp01-dawn-of-palpagos-zoes-strategy-osr-2nd-edition"
   },
   {
     "id": "EBP01-095SP-714033",
@@ -359,7 +359,7 @@
     "sub": "SSP",
     "color": "Blue",
     "dot": "#55c6e8",
-    "marketPrice": 86.18,
+    "marketPrice": 83.68,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/725485_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/725485/palworld-official-card-game-bp02-legends-awaken-frostallion-everlasting-rime-ssp"
   },
@@ -401,7 +401,7 @@
     "sub": "SP",
     "color": "Blue",
     "dot": "#55c6e8",
-    "marketPrice": 19.22,
+    "marketPrice": 18.47,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/725517_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/725517/palworld-official-card-game-bp02-legends-awaken-victors-gambit-sp"
   },
@@ -527,7 +527,7 @@
     "sub": "SSS",
     "color": "Neutral",
     "dot": "#8c9aa0",
-    "marketPrice": 358.61,
+    "marketPrice": 344.97,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/725607_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/725607/palworld-official-card-game-bp02-legends-awaken-soul"
   },
@@ -597,7 +597,7 @@
     "sub": "PR",
     "color": "Green",
     "dot": "#60d98a",
-    "marketPrice": 33.17,
+    "marketPrice": 30.81,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/719818_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/719818/palworld-official-card-game-palworld-promo-cards-gumoss-curious-sprout-epr-006s"
   },
@@ -667,7 +667,7 @@
     "sub": "PR",
     "color": "Purple",
     "dot": "#b983ed",
-    "marketPrice": 39.65,
+    "marketPrice": 39.64,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/722739_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/722739/palworld-official-card-game-palworld-promo-cards-lovander-heartstealer-epr-011"
   },
@@ -765,7 +765,7 @@
     "sub": "PR",
     "color": "Neutral",
     "dot": "#8c9aa0",
-    "marketPrice": 115,
+    "marketPrice": 113.99,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/723006_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/723006/palworld-official-card-game-palworld-promo-cards-lamball-my-first-pal-epr-018"
   },
@@ -919,7 +919,7 @@
     "sub": "PR",
     "color": "Neutral",
     "dot": "#8c9aa0",
-    "marketPrice": 22.27,
+    "marketPrice": 22.41,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/714403_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/714403/palworld-official-card-game-palworld-promo-cards-soul-esoul-003-chillet"
   },
