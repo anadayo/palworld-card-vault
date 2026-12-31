@@ -37,7 +37,7 @@
     "sub": "SP",
     "color": "Red",
     "dot": "#ff6557",
-    "marketPrice": 63.12,
+    "marketPrice": 62.88,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/713903_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/713903/palworld-official-card-game-bp01-dawn-of-palpagos-mounted-machine-gun-sp"
   },
@@ -65,7 +65,7 @@
     "sub": "OSR",
     "color": "Blue",
     "dot": "#55c6e8",
-    "marketPrice": 24.3,
+    "marketPrice": 24.21,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/713918_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/713918/palworld-official-card-game-bp01-dawn-of-palpagos-chillet-dragon-whisperer-osr"
   },
@@ -107,7 +107,7 @@
     "sub": "SP",
     "color": "Blue",
     "dot": "#55c6e8",
-    "marketPrice": 43.31,
+    "marketPrice": 44.69,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/713925_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/713925/palworld-official-card-game-bp01-dawn-of-palpagos-jormuntide-surging-sea-serpent-sp"
   },
@@ -163,7 +163,7 @@
     "sub": "SP",
     "color": "Green",
     "dot": "#60d98a",
-    "marketPrice": 37.33,
+    "marketPrice": 37.02,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/713964_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/713964/palworld-official-card-game-bp01-dawn-of-palpagos-petallia-sweet-blessings-sp"
   },
@@ -222,20 +222,6 @@
     "marketPrice": 54.54,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/714003_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/714003/palworld-official-card-game-bp01-dawn-of-palpagos-katress-abyssal-sorcerer-sp"
-  },
-  {
-    "id": "EBP01-095-714031",
-    "cardNo": "EBP01-095",
-    "productId": "714031",
-    "name": "Zoe's Strategy",
-    "set": "Dawn of Palpagos",
-    "setCode": "BP01",
-    "sub": "RR",
-    "color": "Purple",
-    "dot": "#b983ed",
-    "marketPrice": 15.65,
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/714031_in_1000x1000.jpg",
-    "tcgUrl": "https://www.tcgplayer.com/product/714031/palworld-official-card-game-bp01-dawn-of-palpagos-zoes-strategy"
   },
   {
     "id": "EBP01-095OSR-714032",
@@ -303,7 +289,7 @@
     "sub": "SP",
     "color": "Red",
     "dot": "#ff6557",
-    "marketPrice": 31,
+    "marketPrice": 30.88,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/725448_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/725448/palworld-official-card-game-bp02-legends-awaken-katress-ignis-scathing-counter-sp"
   },
@@ -359,7 +345,7 @@
     "sub": "SSP",
     "color": "Blue",
     "dot": "#55c6e8",
-    "marketPrice": 83.68,
+    "marketPrice": 81.74,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/725485_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/725485/palworld-official-card-game-bp02-legends-awaken-frostallion-everlasting-rime-ssp"
   },
@@ -429,7 +415,7 @@
     "sub": "SP",
     "color": "Green",
     "dot": "#60d98a",
-    "marketPrice": 18.24,
+    "marketPrice": 18.06,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/725529_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/725529/palworld-official-card-game-bp02-legends-awaken-bristla-regal-gaze-sp"
   },
@@ -457,7 +443,7 @@
     "sub": "SSP",
     "color": "Purple",
     "dot": "#b983ed",
-    "marketPrice": 130.86,
+    "marketPrice": 128.8,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/725562_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/725562/palworld-official-card-game-bp02-legends-awaken-frostallion-noct-eternal-darkness-ssp"
   },
@@ -471,7 +457,7 @@
     "sub": "SP",
     "color": "Purple",
     "dot": "#b983ed",
-    "marketPrice": 34.6,
+    "marketPrice": 34.36,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/725565_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/725565/palworld-official-card-game-bp02-legends-awaken-selyne-sayas-moonlit-beacon-sp"
   },
@@ -499,7 +485,7 @@
     "sub": "SP",
     "color": "Purple",
     "dot": "#b983ed",
-    "marketPrice": 71.65,
+    "marketPrice": 66.95,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/725596_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/725596/palworld-official-card-game-bp02-legends-awaken-zoes-gambit-sp"
   },
@@ -555,7 +541,7 @@
     "sub": "PR",
     "color": "Red",
     "dot": "#ff6557",
-    "marketPrice": 61.71,
+    "marketPrice": 60.01,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/719815_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/719815/palworld-official-card-game-palworld-promo-cards-blazehowl-hellflame-defender-epr-003s"
   },
@@ -821,7 +807,7 @@
     "sub": "PR",
     "color": "Red",
     "dot": "#ff6557",
-    "marketPrice": 46.54,
+    "marketPrice": 45.1,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/730009_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/730009/palworld-official-card-game-palworld-promo-cards-foxparks-breathing-practice-epr-022s"
   },
@@ -919,7 +905,7 @@
     "sub": "PR",
     "color": "Neutral",
     "dot": "#8c9aa0",
-    "marketPrice": 22.41,
+    "marketPrice": 22.29,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/714403_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/714403/palworld-official-card-game-palworld-promo-cards-soul-esoul-003-chillet"
   },
@@ -961,7 +947,7 @@
     "sub": "TSP",
     "color": "Red",
     "dot": "#ff6557",
-    "marketPrice": 206.5,
+    "marketPrice": 212.68,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/713802_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/713802/palworld-official-card-game-td01-dawn-of-palpagos-red•blue-grizzbolt-rumbling-tank-tsp"
   },
@@ -1059,9 +1045,23 @@
     "sub": "TSR",
     "color": "Purple",
     "dot": "#b983ed",
-    "marketPrice": 19.08,
+    "marketPrice": 19.12,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/713872_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/713872/palworld-official-card-game-td02-dawn-of-palpagos-green•purple-strike-from-the-darkness-tsr"
+  },
+  {
+    "id": "ETD03-001TSP-738451",
+    "cardNo": "ETD03-001TSP",
+    "productId": "738451",
+    "name": "Kitsun - Determination Ablaze (TSP)",
+    "set": "Eternal Ascent Red/Green",
+    "setCode": "TD03",
+    "sub": "TSP",
+    "color": "Red",
+    "dot": "#ff6557",
+    "marketPrice": 153,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/738451_in_1000x1000.jpg",
+    "tcgUrl": "https://www.tcgplayer.com/product/738451/palworld-official-card-game-td03-eternal-ascent-red•green-kitsun-determination-ablaze-tsp"
   },
   {
     "id": "ETD03-011TSP-738468",
@@ -1073,7 +1073,7 @@
     "sub": "TSP",
     "color": "Green",
     "dot": "#60d98a",
-    "marketPrice": 116,
+    "marketPrice": 108.73,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/738468_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/738468/palworld-official-card-game-td03-eternal-ascent-red•green-petallia-boundless-grace-tsp"
   },
@@ -1087,7 +1087,7 @@
     "sub": "TSP",
     "color": "Blue",
     "dot": "#55c6e8",
-    "marketPrice": 131.74,
+    "marketPrice": 133.39,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/738499_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/738499/palworld-official-card-game-td04-eternal-ascent-blue•purple-pengullet-invincible-payload-tsp"
   },
@@ -1115,7 +1115,7 @@
     "sub": "TSP",
     "color": "Purple",
     "dot": "#b983ed",
-    "marketPrice": 150,
+    "marketPrice": 187.5,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/738516_in_1000x1000.jpg",
     "tcgUrl": "https://www.tcgplayer.com/product/738516/palworld-official-card-game-td04-eternal-ascent-blue•purple-lyleen-noct-emblem-of-moonlight-tsp"
   }
