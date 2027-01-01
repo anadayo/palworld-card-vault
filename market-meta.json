@@ -14,8 +14,8 @@
     "errorCode": "mercari_app_router_without_items"
   },
   "us": {
-    "updatedAt": "2027-01-01",
-    "priceUpdatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
+    "priceUpdatedAt": "2027-01-02",
     "source": "TCGCSV / TCGplayer daily market data",
     "cardCount": 80,
     "successfulThisRun": 80,
