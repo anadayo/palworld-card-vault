@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "parsed": 622,
+  "parsed": 639,
   "published": 80,
   "successful": 80,
   "failed": 0,
@@ -8,7 +8,7 @@
   "sets": [
     {
       "set": "BP01",
-      "cards": 232,
+      "cards": 249,
       "groupId": 24842
     },
     {
